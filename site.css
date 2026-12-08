@@ -580,14 +580,15 @@ html .hero .eyebrow,html:where(.t-home)[data-hero="b"] .hero .eyebrow{letter-spa
 :where(html.t-quem) .bloco p.assoc{font-size:15px;color:var(--muted)}
 :where(html.t-quem) .bloco p.assoc+p.assoc{margin-top:8px}
 
-/* Dúvidas frequentes nas páginas de área (prévia de 08/12/2026): caixas que abrem ao clicar, sem script */
-.faq{margin:8px 0 28px;border-top:1px solid #dad5d1}
-.faq details{background:var(--bloco,#fff);border:1px solid #dad5d1;border-top:0}
-.faq summary{cursor:pointer;list-style:none;padding:14px 16px 14px 44px;position:relative;font-family:Verdana,sans-serif;font-weight:700;font-size:15px;line-height:1.45;color:#2a2627}
+/* Dúvidas frequentes nas páginas de área (08/12/2026, versão 2): lista aberta, sem caixas, no mesmo corpo e largura do texto da página; filetes prata como os da página */
+.faq{max-width:62ch;margin:4px 0 28px;font-size:17px}
+.faq details{border-bottom:1px solid #dad5d1}
+.faq details:first-child{border-top:1px solid #dad5d1}
+.faq summary{cursor:pointer;list-style:none;padding:13px 0 13px 30px;position:relative;line-height:1.5;color:#2a2627}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::before{content:"+";position:absolute;left:16px;top:11px;font-size:20px;font-weight:700;color:#2a2627}
+.faq summary::before{content:"+";position:absolute;left:4px;top:12px;font-size:19px;color:#2f6552}
 .faq details[open] summary::before{content:"\2212"}
-.faq summary:focus-visible{outline:2px solid #2f6552;outline-offset:-2px}
-.faq details p{margin:0;padding:0 16px 16px 44px}
+.faq summary:hover{text-decoration:underline;text-underline-offset:3px}
+.faq summary:focus-visible{outline:2px solid #2f6552;outline-offset:2px}
+.faq details p{margin:0;padding:0 0 16px 30px;color:var(--muted,#5f5f5f)}
 .faq details p a{white-space:nowrap}
-@media (max-width:600px){.faq details p{padding-left:16px}}
